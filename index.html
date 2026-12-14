@@ -31,8 +31,8 @@
       <section class="intro">
         <div class="eyebrow"><span class="eyebrow-line"></span> MAPA INTERATIVO</div>
         <h1>Lago Corumbá <span>IV.</span></h1>
-        <p>Explore a região, demarque pontos e áreas e use o GPS do celular para se localizar.</p>
-        <div class="tags"><span>Goiás, Brasil</span><span>7 municípios</span></div>
+        <p>Explore a região, marque locais de interesse e estime distâncias e áreas. Ative o GPS se quiser ver sua posição.</p>
+        <div class="tags"><span>Goiás, Brasil</span><span>Medidas aproximadas</span></div>
       </section>
 
       <section class="tool-section">
@@ -41,12 +41,12 @@
           <button class="action primary" id="btn-gps" type="button"><span aria-hidden="true">⌖</span><span>Ativar meu GPS</span></button>
           <button class="action" id="btn-lake" type="button"><span aria-hidden="true">◈</span><span>Ver lago</span></button>
         </div>
-        <p class="hint" id="gps-detail" role="status" aria-live="polite">Sua posição só aparece após você permitir a localização.</p>
+        <p class="hint" id="gps-detail" role="status" aria-live="polite">Sua posição só aparece com sua permissão. O GPS não é salvo pelo aplicativo.</p>
       </section>
 
       <section class="tool-section">
         <div class="section-title"><span class="section-number">02</span><h2>Demarcações</h2></div>
-        <p class="section-copy">Use a barra de desenho no mapa para adicionar marcações.</p>
+        <p class="section-copy">Escolha ponto, linha ou área na barra do mapa. Dê um nome à marcação e exporte um backup quando terminar.</p>
         <div class="draw-options" aria-label="Tipos de marcação">
           <div class="draw-option"><span class="shape-icon point-shape">●</span><span><strong>Ponto</strong><small>Locais e referências</small></span></div>
           <div class="draw-option"><span class="shape-icon line-shape">╱</span><span><strong>Linha</strong><small>Trajetos e medidas</small></span></div>
@@ -58,18 +58,18 @@
 
       <section class="tool-section">
         <div class="section-title"><span class="section-number">03</span><h2>Como chegar</h2></div>
-        <p class="section-copy">Defina um ponto de chegada em uma via ou acesso permitido próximo ao lago.</p>
+        <p class="section-copy">Escolha uma entrada terrestre conhecida. Confirme se o acesso é permitido e está aberto antes de sair.</p>
         <div class="control-grid"><button type="button" class="action" id="btn-arrival">✚ <span>Escolher chegada</span></button><button type="button" class="action" id="btn-route">↗ <span>Abrir rota</span></button></div>
-        <p class="hint" id="arrival-detail">Nenhum destino selecionado. Evite marcar o meio da água.</p>
+        <p class="hint" id="arrival-detail">Nenhum destino selecionado. Evite marcar a água ou propriedades sem acesso autorizado.</p>
       </section>
 
       <section class="tool-section file-section">
         <div class="section-title"><span class="section-number">04</span><h2>Seus dados</h2></div>
         <div class="control-grid"><button type="button" class="action" id="btn-export">↓ <span>Exportar GeoJSON</span></button><label for="input-import" class="action file-label">↑ <span>Importar arquivo</span></label></div>
         <input id="input-import" type="file" accept=".json,.geojson,application/geo+json,application/json" hidden>
-        <p class="hint">As marcações são salvas apenas neste navegador. Exporte um arquivo para fazer backup.</p>
+        <p class="hint">As marcações ficam neste navegador e podem ser perdidas se os dados do site forem apagados. Exporte um GeoJSON para guardar uma cópia.</p>
       </section>
-      <footer class="sidebar-footer">Dados cartográficos © OpenStreetMap. Marcação de área aproximada, sem valor cadastral. GPS não é enviado a servidor deste site.</footer>
+      <footer class="sidebar-footer">Dados cartográficos © OpenStreetMap. As medidas são aproximadas e não substituem levantamento topográfico ou consulta ambiental. O GPS não é enviado a servidor deste site; mapas externos usam internet.</footer>
     </aside>
 
     <main class="map-wrapper" aria-label="Mapa interativo">
