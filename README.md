@@ -67,3 +67,8 @@ O projeto não precisa de processo de compilação nem de chaves de API.
 ## Stack
 
 HTML5, CSS3, JavaScript ES Modules, Leaflet 1.9.4, Leaflet Draw 1.0.4 e testes com `node:test` (Node.js 22).
+
+
+## Licença do código
+
+O código original deste projeto é disponibilizado sob a [licença MIT](LICENSE). A licença não se aplica a dados e mapas do OpenStreetMap, imagens e serviços da Esri, dependências ou outros materiais de terceiros, que mantêm suas condições e atribuições. Nenhum direito adicional de cópia ou redistribuição desses materiais é concedido por esta licença.
